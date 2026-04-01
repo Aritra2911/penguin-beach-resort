@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --bg: 255 255 255;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: rgb(var(--bg));
+  color: rgb(15 23 42);
+}
+
+.container-padded {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.glass {
+  @apply bg-white/10 backdrop-blur-xl border border-white/15;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1),
+    0 18px 60px rgba(2, 6, 23, 0.3);
+}
+
+.card {
+  @apply rounded-2xl bg-white/70 backdrop-blur-md border border-white/60;
+  box-shadow: 0 14px 45px rgba(2, 6, 23, 0.12);
+}
+
+.section {
+  @apply py-16 sm:py-24;
+}
+
+.section-title {
+  @apply text-3xl sm:text-4xl font-semibold tracking-tight text-slate-900;
+}
+
+.section-subtitle {
+  @apply mt-3 max-w-2xl text-base sm:text-lg text-slate-600;
+}
+

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e7490"/>
+      <stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#311f16" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <g fill="#ffffff" opacity="0.18">
+    <rect x="140" y="260" width="920" height="320" rx="42"/>
+    <rect x="220" y="330" width="320" height="18" rx="9"/>
+    <rect x="220" y="370" width="240" height="14" rx="7"/>
+    <rect x="220" y="435" width="520" height="44" rx="22"/>
+  </g>
+  <g font-family="Poppins, Arial, sans-serif" fill="#ffffff">
+    <text x="80" y="120" font-size="44" opacity="0.92">Dinner</text>
+    <text x="80" y="170" font-size="18" opacity="0.72">Warm ambience " Slow evenings</text>
+  </g>
+</svg>
+

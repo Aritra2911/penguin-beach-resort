@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#083344"/>
+      <stop offset="0.55" stop-color="#0e7490"/>
+      <stop offset="1" stop-color="#faf7f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#a)"/>
+  <path d="M0,720 C260,660 500,780 820,730 C1140,680 1320,820 1600,760 L1600,1000 L0,1000 Z" fill="#062a35" opacity="0.78"/>
+  <circle cx="1240" cy="260" r="90" fill="#fef9c3" opacity="0.5"/>
+  <g font-family="Poppins, Arial, sans-serif" fill="#fff" opacity="0.92">
+    <text x="90" y="130" font-size="46">Oceania (Sea Adjoining)</text>
+    <text x="90" y="180" font-size="20" opacity="0.78">Sea-facing " Air Conditioned " Double Bed</text>
+  </g>
+</svg>
+
